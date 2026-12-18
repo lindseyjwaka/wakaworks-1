@@ -1,4 +1,4 @@
-/* Name: Lindsey G. Jordan
+/* Name: Lindsey J
 Date: 4/16/2026
 Section: 0007
 Assignment: Problem 1 - Space Invaders
