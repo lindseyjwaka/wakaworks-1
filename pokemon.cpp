@@ -1,4 +1,4 @@
-/* Name: Lindsey G. Jordan
+/* Name: Lindsey J
 Date: 4/20/2026
 Section: 0007
 Assignment: Problem 2 - Pokemon Battle
