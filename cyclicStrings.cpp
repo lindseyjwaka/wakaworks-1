@@ -1,4 +1,4 @@
-/* Name: Lindsey G. Jordan
+/* Name: Lindsey J
 Date: 4/9/2026
 Section: 0007
 Assignment: Extra Credit Problem - Cyclic Palindromes
