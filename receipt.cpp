@@ -1,4 +1,4 @@
-/* Name: Lindsey Jordan
+/* Name: Lindsey J
 Date: 2/14/2026
 Section: 0007
 Assignment: Homework 1
